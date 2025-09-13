@@ -1,0 +1,20 @@
+2025-06-11 22:55:30,677 - INFO - 初始化訓練環境...
+2025-06-11 22:55:30,677 - INFO - 開始訓練循環...
+2025-06-11 22:55:30,677 - INFO - 開始訓練MCTS agent...
+2025-06-11 22:55:30,722 - WARNING - 無法導入 call_player: No module named 'rlcard'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline0: No module named 'baseline0'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline1: No module named 'baseline1'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline2: No module named 'baseline2'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline3: No module named 'baseline3'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline4: No module named 'baseline4'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline5: No module named 'baseline5'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline6: No module named 'baseline6'
+2025-06-11 22:55:30,722 - WARNING - 無法導入 baseline7: No module named 'baseline7'
+2025-06-11 22:55:30,722 - ERROR - 訓練過程中發生錯誤: 沒有可用的對手！請確保至少有一個baseline可用。
+Traceback (most recent call last):
+  File "/Users/yuheng1101/Desktop/final_project-1/train_mcts.py", line 235, in <module>
+    agent, results = train_mcts(
+                     ^^^^^^^^^^^
+  File "/Users/yuheng1101/Desktop/final_project-1/train_mcts.py", line 137, in train_mcts
+    raise RuntimeError("沒有可用的對手！請確保至少有一個baseline可用。")
+RuntimeError: 沒有可用的對手！請確保至少有一個baseline可用。
